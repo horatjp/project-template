@@ -8,7 +8,7 @@ PASS=0; FAIL=0
 patch_json() { python3 -c 'import json,sys; print(json.dumps({"tool_name":"apply_patch","cwd":sys.argv[1],"tool_input":{"command":sys.argv[2]}}))' "$1" "$2"; }
 run() { # run <label> <want_exit> <script> <json> [env...]
   local label="$1" want="$2" script="$3" json="$4"; shift 4
-  local out got; out=$(printf '%s' "$json" | env "$@" bash "$SCRIPTS/$script" 2>&1); got=$?
+  local out got; out=$(printf '%s' "$json" | env "$@" "$SCRIPTS/$script" 2>&1); got=$?
   # 理由表示ケースは終了値だけでなく、依存と拒否理由も検証する。
   case "$label" in
     *パーサ無し*) if ! [[ "$out" == *'jq または python3'* && "$out" == *'検査できないため'* ]]; then got="${got}(理由なし)"; fi ;;
