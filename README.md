@@ -110,7 +110,8 @@ cd my-project
 #    > AGENTS.md を読んで、このプロジェクトの概要を私に質問しながら
 #    > journal の初回エントリと STATUS.md を初期化して。
 #    > ワークスペース直下の AGENTS.md から、構成表の `_archive/`・`_devlog/` の行と、
-#    > セッション開始手順の「ただしテンプレート本体(origin が horatjp/project-template)の保守なら…」の文を削除して。
+#    > セッション開始手順の「ただしテンプレート本体(origin が horatjp/project-template)の保守なら」から
+#    > 「(session-end 等も同じ)」までの文を削除して。
 #    > この README はテンプレートの説明書なので、プロジェクト用の内容に書き換えて
 ```
 
