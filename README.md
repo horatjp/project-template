@@ -72,7 +72,7 @@ project-workspace/
 ├── journal/               # 時系列ログ: 日誌・議事録(YYYY-MM-DD.md、追記専用。ため方は同README)
 ├── docs/                  # 主題別の生きた文書(要件・関係者情報など)
 │   ├── learnings.md       #   運営側の失敗と学び(リポジトリ層と同じゲート・昇格方式)
-│   └── decisions/         #   事業・運営判断の決定記録(リポジトリ層と同じOKF互換書式)
+│   └── decisions/         #   事業・運営判断の決定記録(リポジトリ層と同じ書式)
 ├── materials/             # ファイル原本+AI可読の変換版(方法は同README)
 ├── .agents/skills/        # ワークスペース共有スキル(正典。README 参照)
 ├── .claude/skills/        # → .agents/skills/ への symlink(Claude Code 用の入口)
